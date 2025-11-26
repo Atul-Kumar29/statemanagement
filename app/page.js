@@ -9,6 +9,9 @@ export default function Amazon() {
   
   return (
     <div>
+      <div className="p-4">
+        <button onClick={() => router.push('/places')} className="bg-indigo-600 text-white px-4 py-2 rounded">Browse Tourist Places</button>
+      </div>
       <Navbar />
       <div onClick={(e)=> router.push('/cart')}>view cart</div>
   
